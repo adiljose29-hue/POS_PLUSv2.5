@@ -1,0 +1,26 @@
+
+    Sistema de Vendas Professional Plus
+    Rua Comercial, 123 - Centro
+    (11) 9999-9999
+    
+    ==========================================
+                      RECIBO                  
+    ==========================================
+    
+    Data: 16/11/2025 11:57
+    Nº Venda: #000071
+    PDV: 1 - Loja Centro
+    Operador: Operador Pedro Oliveira
+    Cliente: Não informado
+    
+    
+    ITENS:                                    
+    Água Mineral 500ml         2 x  40.50 =   81.00
+------------------------------------------
+SUBTOTAL: R$    81.00
+TOTAL: R$      81.00
+------------------------------------------
+FORMA PAGAMENTO:
+CARTÃO DÉBITO: R$    81.00
+==========================================
+        Obrigado pela preferência!        

@@ -1,0 +1,21 @@
+2025-11-15 18:27:32,563 - WARNING - 🚨 PERFORMANCE LENTA: processar_tecla - 5740.9ms (limite: 50ms)
+2025-11-15 18:27:32,565 - WARNING - ⏱️  processar_tecla - 5740.9ms (LENTO)
+2025-11-15 18:27:33,634 - INFO - 
+📊 RELATÓRIO DE PERFORMANCE - SISTEMA POS PLUS
+==========================================
+🎯 EFICIÊNCIA DO CACHE:
+   • Consultas cache: 0
+   • Consultas banco: 2
+   • Taxa de acerto: 0.0% ✅
+
+🔀 SISTEMA DE ESTADO:
+   • Mudanças de estado: 0
+
+⌨️  PROCESSAMENTO:
+   • Teclas processadas: 9
+
+💡 EFICIÊNCIA: 0.0% das consultas usaram cache
+==========================================
+        
+2025-11-16 10:18:06,549 - WARNING - 🚨 PERFORMANCE LENTA: processar_tecla - 1994.2ms (limite: 50ms)
+2025-11-16 10:18:06,551 - WARNING - ⏱️  processar_tecla - 1994.2ms (LENTO)

@@ -1,0 +1,1233 @@
+2025-11-16 10:42:08,749 - POS_Performance - INFO - Consulta moderada - 0.555s - SELECT produto 1...
+2025-11-16 10:42:08,752 - POS_Performance - INFO - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Otimizado",
+  "timestamp": "2025-11-16T10:42:08.752054",
+  "tempo_sessao_segundos": 0.5581398010253906,
+  "consultas_total": 1,
+  "tempo_medio_consulta": 0.5548803806304932,
+  "erros_total": 0,
+  "consultas_por_segundo": 1.7916658123338323
+}
+2025-11-16 10:42:08,754 - POS_Performance - INFO - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Otimizado",
+  "timestamp": "2025-11-16T10:42:08.754661",
+  "tempo_sessao_segundos": 0.5607504844665527,
+  "consultas_total": 1,
+  "tempo_medio_consulta": 0.5548803806304932,
+  "erros_total": 0,
+  "consultas_por_segundo": 1.783324362084697
+}
+2025-11-16 10:50:30 - POS_Performance - INFO - [MainThread] - Consulta moderada - 0.550s - SELECT produto 1...
+2025-11-16 10:50:30 - POS_Performance - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Otimizado",
+  "tempo_sessao_segundos": 0.5512347221374512,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "tempo_medio_consulta": 0.5500993728637695,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "consultas_por_segundo": 1.8141092348508636,
+  "timestamp_geracao": "2025-11-16T10:50:30.405569",
+  "timestamp_lega": "2025-11-16 10:50:30",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 10:50:30 - POS_Performance - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Otimizado",
+  "tempo_sessao_segundos": 0.5541653633117676,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "tempo_medio_consulta": 0.5500993728637695,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "consultas_por_segundo": 1.8045155222691365,
+  "timestamp_geracao": "2025-11-16T10:50:30.408496",
+  "timestamp_lega": "2025-11-16 10:50:30",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 10:58:24 - POS_Performance - INFO - [MainThread] - Consulta moderada - 0.582s - SELECT produto 1...
+2025-11-16 10:58:24 - POS_Performance - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Otimizado",
+  "tempo_sessao_segundos": 0.5843799114227295,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "tempo_medio_consulta": 0.5817780494689941,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "consultas_por_segundo": 1.7112155644868132,
+  "timestamp_geracao": "2025-11-16T10:58:24.074791",
+  "timestamp_lega": "2025-11-16 10:58:24",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 10:58:24 - POS_Performance - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Otimizado",
+  "tempo_sessao_segundos": 0.5870370864868164,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "tempo_medio_consulta": 0.5817780494689941,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "consultas_por_segundo": 1.7034698880518817,
+  "timestamp_geracao": "2025-11-16T10:58:24.077443",
+  "timestamp_lega": "2025-11-16 10:58:24",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 10:58:24 - POS_Performance - INFO - [MainThread] - Cache persistente estado inicializado
+2025-11-16 10:58:24 - POS_Performance - INFO - [MainThread] - CACHE_ESTADO_MISS - estado_global
+2025-11-16 10:58:24 - POS_Performance - INFO - [MainThread] - Cache persistente produtos inicializado
+2025-11-16 10:58:24 - POS_Performance - INFO - [MainThread] - Cache persistente clientes inicializado
+2025-11-16 10:58:24 - POS_Performance - INFO - [MainThread] - CACHE_PRODUTOS_MISS - produto_1
+2025-11-16 10:58:25 - POS_Performance - INFO - [MainThread] - CACHE_PRODUTOS_SET - produto_1
+2025-11-16 10:58:25 - POS_Performance - INFO - [MainThread] - CACHE_BANCO_LOAD - produto_1
+2025-11-16 10:58:25 - POS_Performance - INFO - [MainThread] - TIMING - obter_produto_1 - 0.158s
+2025-11-16 10:58:25 - POS_Performance - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Completo",
+  "tempo_sessao_segundos": 0.9342763423919678,
+  "consultas_total": 0,
+  "consultas_cache": 0,
+  "consultas_banco": 2,
+  "tempo_medio_consulta": 0,
+  "taxa_acerto_cache": 0.0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "consultas_por_segundo": 0.0,
+  "timestamp_geracao": "2025-11-16T10:58:25.015654",
+  "timestamp_lega": "2025-11-16 10:58:25",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 10:58:25 - POS_Performance - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Completo",
+  "tempo_sessao_segundos": 0.9404785633087158,
+  "consultas_total": 0,
+  "consultas_cache": 0,
+  "consultas_banco": 2,
+  "tempo_medio_consulta": 0,
+  "taxa_acerto_cache": 0.0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "consultas_por_segundo": 0.0,
+  "timestamp_geracao": "2025-11-16T10:58:25.021847",
+  "timestamp_lega": "2025-11-16 10:58:25",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 10:58:25 - POS_Performance - INFO - [MainThread] - CACHE_ESTADO_SET - estado_global
+2025-11-16 10:59:03 - POS_Performance - INFO - [MainThread] - Consulta rápida - 0.467s - SELECT produto 1...
+2025-11-16 10:59:03 - POS_Performance - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Otimizado",
+  "tempo_sessao_segundos": 0.46764063835144043,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "tempo_medio_consulta": 0.46657562255859375,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "consultas_por_segundo": 2.1383941385532066,
+  "timestamp_geracao": "2025-11-16T10:59:03.136691",
+  "timestamp_lega": "2025-11-16 10:59:03",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 10:59:03 - POS_Performance - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Otimizado",
+  "tempo_sessao_segundos": 0.47022199630737305,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "tempo_medio_consulta": 0.46657562255859375,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "consultas_por_segundo": 2.1266550860081916,
+  "timestamp_geracao": "2025-11-16T10:59:03.139269",
+  "timestamp_lega": "2025-11-16 10:59:03",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 10:59:03 - POS_Performance - INFO - [MainThread] - Cache persistente estado inicializado
+2025-11-16 10:59:03 - POS_Performance - INFO - [MainThread] - CACHE_ESTADO_HIT_PERSISTENTE - estado_global
+2025-11-16 10:59:03 - POS_Performance - INFO - [MainThread] - Cache persistente produtos inicializado
+2025-11-16 10:59:03 - POS_Performance - INFO - [MainThread] - Cache persistente clientes inicializado
+2025-11-16 10:59:03 - POS_Performance - INFO - [MainThread] - CACHE_PRODUTOS_HIT_PERSISTENTE - produto_1
+2025-11-16 10:59:03 - POS_Performance - INFO - [MainThread] - TIMING - obter_produto_1 - 0.000s
+2025-11-16 10:59:03 - POS_Performance - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Completo",
+  "tempo_sessao_segundos": 0.009896039962768555,
+  "consultas_total": 0,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "tempo_medio_consulta": 0,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "consultas_por_segundo": 0.0,
+  "timestamp_geracao": "2025-11-16T10:59:03.152998",
+  "timestamp_lega": "2025-11-16 10:59:03",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 10:59:03 - POS_Performance - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Completo",
+  "tempo_sessao_segundos": 0.01294088363647461,
+  "consultas_total": 0,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "tempo_medio_consulta": 0,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "consultas_por_segundo": 0.0,
+  "timestamp_geracao": "2025-11-16T10:59:03.156044",
+  "timestamp_lega": "2025-11-16 10:59:03",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 10:59:03 - POS_Performance - INFO - [MainThread] - CACHE_ESTADO_SET - estado_global
+2025-11-16 11:11:11 - POS_Performance_POS_PLUSv2_Otimizado - INFO - [MainThread] - ✅ Consulta normal - 0.571s - SELECT produto 1...
+2025-11-16 11:11:11 - POS_Performance_POS_PLUSv2_Otimizado - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Otimizado",
+  "tempo_sessao_segundos": 0.572023868560791,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "cache_hits": 0,
+  "cache_misses": 0,
+  "tempo_medio_consulta": 0.57108473777771,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "consultas_por_segundo": 1.7481787998042715,
+  "timestamp_geracao": "2025-11-16T11:11:11.651048",
+  "timestamp_lega": "2025-11-16 11:11:11",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:11:11 - POS_Performance_POS_PLUSv2_Otimizado - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Otimizado",
+  "tempo_sessao_segundos": 0.5741276741027832,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "cache_hits": 0,
+  "cache_misses": 0,
+  "tempo_medio_consulta": 0.57108473777771,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "consultas_por_segundo": 1.7417728583851106,
+  "timestamp_geracao": "2025-11-16T11:11:11.653150",
+  "timestamp_lega": "2025-11-16 11:11:11",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:11:11 - POS_Performance_POS_PLUSv2_Completo - INFO - [MainThread] - Cache persistente estado inicializado
+2025-11-16 11:11:11 - POS_Performance_POS_PLUSv2_Completo - INFO - [MainThread] - CACHE_ESTADO_HIT_PERSISTENTE - estado_global
+2025-11-16 11:11:11 - POS_Performance_POS_PLUSv2_Completo - INFO - [MainThread] - Cache persistente produtos inicializado
+2025-11-16 11:11:11 - POS_Performance_POS_PLUSv2_Completo - INFO - [MainThread] - Cache persistente clientes inicializado
+2025-11-16 11:11:11 - POS_Performance_POS_PLUSv2_Completo - INFO - [MainThread] - CACHE_PRODUTOS_HIT_PERSISTENTE - produto_1
+2025-11-16 11:11:11 - POS_Performance_POS_PLUSv2_Completo - INFO - [MainThread] - TIMING - obter_produto_1 - 0.000s
+2025-11-16 11:11:11 - POS_Performance_POS_PLUSv2_Completo - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Completo",
+  "tempo_sessao_segundos": 0.006638288497924805,
+  "consultas_total": 0,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "cache_hits": 0,
+  "cache_misses": 0,
+  "tempo_medio_consulta": 0,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "consultas_por_segundo": 0.0,
+  "timestamp_geracao": "2025-11-16T11:11:11.663957",
+  "timestamp_lega": "2025-11-16 11:11:11",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:11:11 - POS_Performance_POS_PLUSv2_Completo - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Completo",
+  "tempo_sessao_segundos": 0.009271860122680664,
+  "consultas_total": 0,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "cache_hits": 0,
+  "cache_misses": 0,
+  "tempo_medio_consulta": 0,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "consultas_por_segundo": 0.0,
+  "timestamp_geracao": "2025-11-16T11:11:11.666589",
+  "timestamp_lega": "2025-11-16 11:11:11",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:11:11 - POS_Performance_POS_PLUSv2_Completo - INFO - [MainThread] - CACHE_ESTADO_SET - estado_global
+2025-11-16 11:11:12 - POS_Performance_POS_PLUS - INFO - [MainThread] - Analisador de performance configurado: AnalisadorPerformance
+2025-11-16 11:15:40 - POS_Performance_POS_PLUSv2_Otimizado - INFO - [MainThread] - ✅ Consulta normal - 0.575s - SELECT produto 1...
+2025-11-16 11:15:40 - POS_Performance_POS_PLUSv2_Otimizado - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Otimizado",
+  "tempo_sessao_segundos": 0.5771646499633789,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "cache_hits": 0,
+  "cache_misses": 0,
+  "tempo_medio_consulta": 0.575026273727417,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "consultas_por_segundo": 1.732607844336014,
+  "timestamp_geracao": "2025-11-16T11:15:40.263338",
+  "timestamp_lega": "2025-11-16 11:15:40",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:15:40 - POS_Performance_POS_PLUSv2_Otimizado - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Otimizado",
+  "tempo_sessao_segundos": 0.5795667171478271,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "cache_hits": 0,
+  "cache_misses": 0,
+  "tempo_medio_consulta": 0.575026273727417,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "consultas_por_segundo": 1.7254268929058172,
+  "timestamp_geracao": "2025-11-16T11:15:40.265739",
+  "timestamp_lega": "2025-11-16 11:15:40",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:15:40 - POS_Performance_POS_PLUSv2_Completo - INFO - [MainThread] - Cache persistente estado inicializado
+2025-11-16 11:15:40 - POS_Performance_POS_PLUSv2_Completo - INFO - [MainThread] - CACHE_ESTADO_HIT_PERSISTENTE - estado_global
+2025-11-16 11:15:40 - POS_Performance_POS_PLUSv2_Completo - INFO - [MainThread] - Cache persistente produtos inicializado
+2025-11-16 11:15:40 - POS_Performance_POS_PLUSv2_Completo - INFO - [MainThread] - Cache persistente clientes inicializado
+2025-11-16 11:15:40 - POS_Performance_POS_PLUSv2_Completo - INFO - [MainThread] - CACHE_PRODUTOS_HIT_PERSISTENTE - produto_1
+2025-11-16 11:15:40 - POS_Performance_POS_PLUSv2_Completo - INFO - [MainThread] - TIMING - obter_produto_1 - 0.000s
+2025-11-16 11:15:40 - POS_Performance_POS_PLUSv2_Completo - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Completo",
+  "tempo_sessao_segundos": 0.005701303482055664,
+  "consultas_total": 0,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "cache_hits": 0,
+  "cache_misses": 0,
+  "tempo_medio_consulta": 0,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "consultas_por_segundo": 0.0,
+  "timestamp_geracao": "2025-11-16T11:15:40.275321",
+  "timestamp_lega": "2025-11-16 11:15:40",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:15:40 - POS_Performance_POS_PLUSv2_Completo - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Completo",
+  "tempo_sessao_segundos": 0.008291959762573242,
+  "consultas_total": 0,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "cache_hits": 0,
+  "cache_misses": 0,
+  "tempo_medio_consulta": 0,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "consultas_por_segundo": 0.0,
+  "timestamp_geracao": "2025-11-16T11:15:40.277910",
+  "timestamp_lega": "2025-11-16 11:15:40",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:15:40 - POS_Performance_POS_PLUSv2_Completo - INFO - [MainThread] - CACHE_ESTADO_SET - estado_global
+2025-11-16 11:15:41 - POS_Performance_POS_PLUS - INFO - [MainThread] - Analisador de performance configurado: AnalisadorPerformance
+2025-11-16 11:34:41 - POS_Performance_POS_PLUSv2_Otimizado - INFO - [MainThread] - ✅ Consulta normal - 0.527s - SELECT produto 1...
+2025-11-16 11:34:41 - POS_Performance_POS_PLUSv2_Otimizado - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Otimizado",
+  "tempo_sessao_segundos": 0.528801441192627,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "cache_hits": 0,
+  "cache_misses": 0,
+  "tempo_medio_consulta": 0.5267488956451416,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "teclas_validas": 0,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 1.8910689761825539,
+  "timestamp_geracao": "2025-11-16T11:34:41.348326",
+  "timestamp_lega": "2025-11-16 11:34:41",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:34:41 - POS_Performance_POS_PLUSv2_Otimizado - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Otimizado",
+  "tempo_sessao_segundos": 0.5313093662261963,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "cache_hits": 0,
+  "cache_misses": 0,
+  "tempo_medio_consulta": 0.5267488956451416,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "teclas_validas": 0,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 1.8821426151449894,
+  "timestamp_geracao": "2025-11-16T11:34:41.350823",
+  "timestamp_lega": "2025-11-16 11:34:41",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:34:41 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - Cache persistente estado inicializado
+2025-11-16 11:34:41 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - CACHE_ESTADO_HIT_PERSISTENTE - estado_global
+2025-11-16 11:34:41 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - CACHE_MEMORIA_MISS - produto_1
+2025-11-16 11:34:41 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - CACHE_MEMORIA_STORE - produto_1
+2025-11-16 11:34:41 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - CACHE_BANCO_LOAD - produto_1
+2025-11-16 11:34:41 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - TIMING - obter_produto_1 - 0.003s
+2025-11-16 11:34:41 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Corrigido",
+  "tempo_sessao_segundos": 0.006237506866455078,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 1,
+  "cache_hits": 0,
+  "cache_misses": 1,
+  "tempo_medio_consulta": 0.0029649734497070312,
+  "taxa_acerto_cache": 0.0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "teclas_validas": 0,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 160.3204647962694,
+  "timestamp_geracao": "2025-11-16T11:34:41.360609",
+  "timestamp_lega": "2025-11-16 11:34:41",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:34:41 - POS_Performance_POS_PLUSv2_Corrigido - ERROR - [MainThread] - ERRO - limpar_recursos_completo: 'POSSystemCompleto' object has no attribute 'cache_produtos'
+2025-11-16 11:34:42 - POS_Performance_POS_PLUS - INFO - [MainThread] - Analisador de performance configurado: AnalisadorPerformance
+2025-11-16 11:34:44 - POS_Performance_POS_PLUS - INFO - [MainThread] - CACHE_SISTEMA_MISS
+2025-11-16 11:34:45 - POS_Performance_POS_PLUS - INFO - [MainThread] - CACHE_SISTEMA_MISS
+2025-11-16 11:35:54 - POS_Performance_POS_PLUSv2_Otimizado - INFO - [MainThread] - ✅ Consulta normal - 0.531s - SELECT produto 1...
+2025-11-16 11:35:54 - POS_Performance_POS_PLUSv2_Otimizado - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Otimizado",
+  "tempo_sessao_segundos": 0.5330121517181396,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "cache_hits": 0,
+  "cache_misses": 0,
+  "tempo_medio_consulta": 0.530879020690918,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "teclas_validas": 0,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 1.8761298345198079,
+  "timestamp_geracao": "2025-11-16T11:35:54.054446",
+  "timestamp_lega": "2025-11-16 11:35:54",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:35:54 - POS_Performance_POS_PLUSv2_Otimizado - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Otimizado",
+  "tempo_sessao_segundos": 0.5352756977081299,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "cache_hits": 0,
+  "cache_misses": 0,
+  "tempo_medio_consulta": 0.530879020690918,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "teclas_validas": 0,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 1.8681961543960672,
+  "timestamp_geracao": "2025-11-16T11:35:54.056711",
+  "timestamp_lega": "2025-11-16 11:35:54",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:35:54 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - Cache persistente estado inicializado
+2025-11-16 11:35:54 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - CACHE_ESTADO_HIT_PERSISTENTE - estado_global
+2025-11-16 11:35:54 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - CACHE_MEMORIA_MISS - produto_1
+2025-11-16 11:35:54 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - CACHE_MEMORIA_STORE - produto_1
+2025-11-16 11:35:54 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - CACHE_BANCO_LOAD - produto_1
+2025-11-16 11:35:54 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - TIMING - obter_produto_1 - 0.005s
+2025-11-16 11:35:54 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Corrigido",
+  "tempo_sessao_segundos": 0.006863117218017578,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 1,
+  "cache_hits": 0,
+  "cache_misses": 1,
+  "tempo_medio_consulta": 0.004575252532958984,
+  "taxa_acerto_cache": 0.0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "teclas_validas": 0,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 145.70638504828736,
+  "timestamp_geracao": "2025-11-16T11:35:54.067562",
+  "timestamp_lega": "2025-11-16 11:35:54",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:35:54 - POS_Performance_POS_PLUSv2_Corrigido - ERROR - [MainThread] - ERRO - limpar_recursos_completo: 'POSSystemCompleto' object has no attribute 'cache_produtos'
+2025-11-16 11:35:54 - POS_Performance_POS_PLUS - INFO - [MainThread] - Analisador de performance configurado: AnalisadorPerformance
+2025-11-16 11:35:57 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:35:57 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:35:57 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:35:58 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:35:58 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:35:58 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:36:02 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 4.706s
+2025-11-16 11:36:02 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:36:04 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUS",
+  "tempo_sessao_segundos": 10.569573402404785,
+  "consultas_total": 0,
+  "consultas_cache": 0,
+  "consultas_banco": 2,
+  "cache_hits": 0,
+  "cache_misses": 2,
+  "tempo_medio_consulta": 0,
+  "taxa_acerto_cache": 0.0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 9,
+  "teclas_validas": 9,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 0.0,
+  "timestamp_geracao": "2025-11-16T11:36:04.890212",
+  "timestamp_lega": "2025-11-16 11:36:04",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:36:04 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATÓRIO_CONSOLE - Relatório exibido no console
+2025-11-16 11:36:05 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:36:05 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:36:07 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:36:11 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.039s
+2025-11-16 11:36:13 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:36:15 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:36:15 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:36:16 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:36:17 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:36:18 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:36:19 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:36:19 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:36:20 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:36:20 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:36:21 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:36:24 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 1.998s
+2025-11-16 11:41:07 - POS_Performance_POS_PLUSv2_Otimizado - INFO - [MainThread] - ✅ Consulta normal - 0.505s - SELECT produto 1...
+2025-11-16 11:41:07 - POS_Performance_POS_PLUSv2_Otimizado - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Otimizado",
+  "tempo_sessao_segundos": 0.5067856311798096,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "cache_hits": 0,
+  "cache_misses": 0,
+  "tempo_medio_consulta": 0.5047206878662109,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "teclas_validas": 0,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 1.9732209014528985,
+  "timestamp_geracao": "2025-11-16T11:41:07.306905",
+  "timestamp_lega": "2025-11-16 11:41:07",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:41:07 - POS_Performance_POS_PLUSv2_Otimizado - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Otimizado",
+  "tempo_sessao_segundos": 0.5091023445129395,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "cache_hits": 0,
+  "cache_misses": 0,
+  "tempo_medio_consulta": 0.5047206878662109,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "teclas_validas": 0,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 1.9642415926343937,
+  "timestamp_geracao": "2025-11-16T11:41:07.309222",
+  "timestamp_lega": "2025-11-16 11:41:07",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:41:07 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - Cache persistente estado inicializado
+2025-11-16 11:41:07 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - CACHE_ESTADO_HIT_PERSISTENTE - estado_global
+2025-11-16 11:41:07 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - CACHE_MEMORIA_MISS - produto_1
+2025-11-16 11:41:07 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - CACHE_MEMORIA_STORE - produto_1
+2025-11-16 11:41:07 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - CACHE_BANCO_LOAD - produto_1
+2025-11-16 11:41:07 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - TIMING - obter_produto_1 - 0.003s
+2025-11-16 11:41:07 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Corrigido",
+  "tempo_sessao_segundos": 0.005351066589355469,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 1,
+  "cache_hits": 0,
+  "cache_misses": 1,
+  "tempo_medio_consulta": 0.0032150745391845703,
+  "taxa_acerto_cache": 0.0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "teclas_validas": 0,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 186.87863126002495,
+  "timestamp_geracao": "2025-11-16T11:41:07.318352",
+  "timestamp_lega": "2025-11-16 11:41:07",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:41:07 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - Cache completo limpo
+2025-11-16 11:41:07 - POS_Performance_POS_PLUSv2_Corrigido - ERROR - [MainThread] - ERRO - limpar_recursos_completo: 'POSSystemCompleto' object has no attribute 'cache_produtos'
+2025-11-16 11:41:08 - POS_Performance_POS_PLUS - INFO - [MainThread] - Analisador de performance configurado: AnalisadorPerformance
+2025-11-16 11:41:10 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:41:10 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:41:10 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:41:11 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:41:11 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:41:11 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:41:15 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 3.739s
+2025-11-16 11:41:15 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:41:15 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:41:15 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:41:18 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUS",
+  "tempo_sessao_segundos": 10.569889068603516,
+  "consultas_total": 0,
+  "consultas_cache": 0,
+  "consultas_banco": 2,
+  "cache_hits": 0,
+  "cache_misses": 2,
+  "tempo_medio_consulta": 0,
+  "taxa_acerto_cache": 0.0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 10,
+  "teclas_validas": 10,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 0.0,
+  "timestamp_geracao": "2025-11-16T11:41:18.160393",
+  "timestamp_lega": "2025-11-16 11:41:18",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:41:18 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATÓRIO_CONSOLE - Relatório exibido no console
+2025-11-16 11:41:29 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:41:29 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:41:30 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:41:32 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:41:33 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:41:34 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.002s
+2025-11-16 11:41:58 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:42:06 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:42:06 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:42:07 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:42:08 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:42:09 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:42:09 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.002s
+2025-11-16 11:42:10 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:42:11 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:42:11 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:42:12 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:42:12 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:42:14 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 1.447s
+2025-11-16 11:42:33 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:42:33 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:42:36 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.002s
+2025-11-16 11:43:18 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUS",
+  "tempo_sessao_segundos": 130.6002116203308,
+  "consultas_total": 0,
+  "consultas_cache": 0,
+  "consultas_banco": 4,
+  "cache_hits": 0,
+  "cache_misses": 4,
+  "tempo_medio_consulta": 0,
+  "taxa_acerto_cache": 0.0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 32,
+  "teclas_validas": 32,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 0.0,
+  "timestamp_geracao": "2025-11-16T11:43:18.190716",
+  "timestamp_lega": "2025-11-16 11:43:18",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:43:18 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATÓRIO_CONSOLE - Relatório exibido no console
+2025-11-16 11:43:32 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:43:32 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:43:34 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.002s
+2025-11-16 11:44:03 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:44:04 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:44:08 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.002s
+2025-11-16 11:44:19 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:44:27 - POS_Performance_POS_PLUSv2_Otimizado - INFO - [MainThread] - ✅ Consulta normal - 0.507s - SELECT produto 1...
+2025-11-16 11:44:27 - POS_Performance_POS_PLUSv2_Otimizado - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Otimizado",
+  "tempo_sessao_segundos": 0.5095810890197754,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "cache_hits": 0,
+  "cache_misses": 0,
+  "tempo_medio_consulta": 0.507375955581665,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "teclas_validas": 0,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 1.962396214356363,
+  "timestamp_geracao": "2025-11-16T11:44:27.692026",
+  "timestamp_lega": "2025-11-16 11:44:27",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:44:27 - POS_Performance_POS_PLUSv2_Otimizado - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Otimizado",
+  "tempo_sessao_segundos": 0.5120105743408203,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "cache_hits": 0,
+  "cache_misses": 0,
+  "tempo_medio_consulta": 0.507375955581665,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "teclas_validas": 0,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 1.953084662924069,
+  "timestamp_geracao": "2025-11-16T11:44:27.694455",
+  "timestamp_lega": "2025-11-16 11:44:27",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:44:27 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - Cache persistente estado inicializado
+2025-11-16 11:44:27 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - CACHE_ESTADO_HIT_PERSISTENTE - estado_global
+2025-11-16 11:44:27 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - CACHE_MEMORIA_MISS - produto_1
+2025-11-16 11:44:27 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - CACHE_MEMORIA_STORE - produto_1
+2025-11-16 11:44:27 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - CACHE_BANCO_LOAD - produto_1
+2025-11-16 11:44:27 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - TIMING - obter_produto_1 - 0.003s
+2025-11-16 11:44:27 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Corrigido",
+  "tempo_sessao_segundos": 0.0074002742767333984,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 1,
+  "cache_hits": 0,
+  "cache_misses": 1,
+  "tempo_medio_consulta": 0.003127574920654297,
+  "taxa_acerto_cache": 0.0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "teclas_validas": 0,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 135.13012661490384,
+  "timestamp_geracao": "2025-11-16T11:44:27.705811",
+  "timestamp_lega": "2025-11-16 11:44:27",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:44:27 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - Cache completo limpo
+2025-11-16 11:44:27 - POS_Performance_POS_PLUSv2_Corrigido - ERROR - [MainThread] - ERRO - limpar_recursos_completo: 'POSSystemCompleto' object has no attribute 'cache_produtos'
+2025-11-16 11:44:28 - POS_Performance_POS_PLUS - INFO - [MainThread] - Analisador de performance configurado: AnalisadorPerformance
+2025-11-16 11:44:31 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:44:31 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:44:31 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:44:31 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:44:31 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:44:31 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:44:33 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 2.234s
+2025-11-16 11:44:33 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:44:34 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:44:34 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:44:38 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUS",
+  "tempo_sessao_segundos": 10.562159538269043,
+  "consultas_total": 0,
+  "consultas_cache": 0,
+  "consultas_banco": 2,
+  "cache_hits": 0,
+  "cache_misses": 2,
+  "tempo_medio_consulta": 0,
+  "taxa_acerto_cache": 0.0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 10,
+  "teclas_validas": 10,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 0.0,
+  "timestamp_geracao": "2025-11-16T11:44:38.522940",
+  "timestamp_lega": "2025-11-16 11:44:38",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:44:38 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATÓRIO_CONSOLE - Relatório exibido no console
+2025-11-16 11:44:47 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:44:47 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:44:47 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:44:48 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:44:49 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:44:50 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:44:50 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:44:51 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:44:52 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:44:52 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:44:53 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:44:53 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.017s
+2025-11-16 11:46:13 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:46:18 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:46:30 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.002s
+2025-11-16 11:46:37 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:46:38 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:46:38 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUS",
+  "tempo_sessao_segundos": 130.59537291526794,
+  "consultas_total": 0,
+  "consultas_cache": 0,
+  "consultas_banco": 3,
+  "cache_hits": 0,
+  "cache_misses": 3,
+  "tempo_medio_consulta": 0,
+  "taxa_acerto_cache": 0.0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 27,
+  "teclas_validas": 27,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 0.0,
+  "timestamp_geracao": "2025-11-16T11:46:38.556146",
+  "timestamp_lega": "2025-11-16 11:46:38",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:46:38 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATÓRIO_CONSOLE - Relatório exibido no console
+2025-11-16 11:52:55 - POS_Performance_POS_PLUSv2_Otimizado - INFO - [MainThread] - ✅ Consulta normal - 0.493s - SELECT produto 1...
+2025-11-16 11:52:55 - POS_Performance_POS_PLUSv2_Otimizado - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Otimizado",
+  "tempo_sessao_segundos": 0.4944930076599121,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "cache_hits": 0,
+  "cache_misses": 0,
+  "tempo_medio_consulta": 0.49260830879211426,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "teclas_validas": 0,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 2.0222732870021707,
+  "timestamp_geracao": "2025-11-16T11:52:55.439993",
+  "timestamp_lega": "2025-11-16 11:52:55",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:52:55 - POS_Performance_POS_PLUSv2_Otimizado - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Otimizado",
+  "tempo_sessao_segundos": 0.496845006942749,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "cache_hits": 0,
+  "cache_misses": 0,
+  "tempo_medio_consulta": 0.49260830879211426,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "teclas_validas": 0,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 2.0127001097451482,
+  "timestamp_geracao": "2025-11-16T11:52:55.442344",
+  "timestamp_lega": "2025-11-16 11:52:55",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:52:55 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - Cache persistente estado inicializado
+2025-11-16 11:52:55 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - CACHE_ESTADO_MISS - estado_global
+2025-11-16 11:52:55 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - CACHE_MEMORIA_MISS - produto_1
+2025-11-16 11:52:55 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - CACHE_MEMORIA_STORE - produto_1
+2025-11-16 11:52:55 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - CACHE_BANCO_LOAD - produto_1
+2025-11-16 11:52:55 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - TIMING - obter_produto_1 - 0.007s
+2025-11-16 11:52:55 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Corrigido",
+  "tempo_sessao_segundos": 0.20447373390197754,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 2,
+  "cache_hits": 0,
+  "cache_misses": 2,
+  "tempo_medio_consulta": 0.006505250930786133,
+  "taxa_acerto_cache": 0.0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "teclas_validas": 0,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 4.8906037020842446,
+  "timestamp_geracao": "2025-11-16T11:52:55.650735",
+  "timestamp_lega": "2025-11-16 11:52:55",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:52:55 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - Cache completo limpo
+2025-11-16 11:52:55 - POS_Performance_POS_PLUSv2_Corrigido - ERROR - [MainThread] - ERRO - limpar_recursos_completo: 'POSSystemCompleto' object has no attribute 'cache_produtos'
+2025-11-16 11:52:56 - POS_Performance_POS_PLUS - INFO - [MainThread] - Analisador de performance configurado: AnalisadorPerformance
+2025-11-16 11:52:59 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:52:59 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:52:59 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:52:59 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:52:59 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:52:59 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:53:06 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUS",
+  "tempo_sessao_segundos": 10.572322845458984,
+  "consultas_total": 0,
+  "consultas_cache": 0,
+  "consultas_banco": 2,
+  "cache_hits": 0,
+  "cache_misses": 2,
+  "tempo_medio_consulta": 0,
+  "taxa_acerto_cache": 0.0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 8,
+  "teclas_validas": 8,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 0.0,
+  "timestamp_geracao": "2025-11-16T11:53:06.493622",
+  "timestamp_lega": "2025-11-16 11:53:06",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:53:06 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATÓRIO_CONSOLE - Relatório exibido no console
+2025-11-16 11:53:37 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 37.731s
+2025-11-16 11:53:37 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:53:38 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:53:38 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:54:01 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:54:02 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:54:03 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:54:03 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:54:04 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:54:05 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:54:06 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:54:07 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:54:07 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:54:08 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:54:08 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:54:12 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.017s
+2025-11-16 11:54:33 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:54:44 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:54:46 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.002s
+2025-11-16 11:55:06 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUS",
+  "tempo_sessao_segundos": 130.59600353240967,
+  "consultas_total": 0,
+  "consultas_cache": 0,
+  "consultas_banco": 3,
+  "cache_hits": 0,
+  "cache_misses": 3,
+  "tempo_medio_consulta": 0,
+  "taxa_acerto_cache": 0.0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 25,
+  "teclas_validas": 25,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 0.0,
+  "timestamp_geracao": "2025-11-16T11:55:06.517311",
+  "timestamp_lega": "2025-11-16 11:55:06",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:55:06 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATÓRIO_CONSOLE - Relatório exibido no console
+2025-11-16 11:57:06 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUS",
+  "tempo_sessao_segundos": 250.64194416999817,
+  "consultas_total": 0,
+  "consultas_cache": 0,
+  "consultas_banco": 3,
+  "cache_hits": 0,
+  "cache_misses": 3,
+  "tempo_medio_consulta": 0,
+  "taxa_acerto_cache": 0.0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 25,
+  "teclas_validas": 25,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 0.0,
+  "timestamp_geracao": "2025-11-16T11:57:06.563254",
+  "timestamp_lega": "2025-11-16 11:57:06",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:57:06 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATÓRIO_CONSOLE - Relatório exibido no console
+2025-11-16 11:57:27 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:57:27 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:57:28 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:57:28 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:57:29 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:57:31 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.002s
+2025-11-16 11:57:49 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:58:02 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:58:03 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:58:03 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:58:03 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.001s
+2025-11-16 11:58:28 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 11:58:29 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.002s
+2025-11-16 11:59:06 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUS",
+  "tempo_sessao_segundos": 370.6685826778412,
+  "consultas_total": 0,
+  "consultas_cache": 0,
+  "consultas_banco": 5,
+  "cache_hits": 0,
+  "cache_misses": 5,
+  "tempo_medio_consulta": 0,
+  "taxa_acerto_cache": 0.0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 38,
+  "teclas_validas": 38,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 0.0,
+  "timestamp_geracao": "2025-11-16T11:59:06.589897",
+  "timestamp_lega": "2025-11-16 11:59:06",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 11:59:06 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATÓRIO_CONSOLE - Relatório exibido no console
+2025-11-16 12:01:06 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUS",
+  "tempo_sessao_segundos": 490.68667483329773,
+  "consultas_total": 0,
+  "consultas_cache": 0,
+  "consultas_banco": 5,
+  "cache_hits": 0,
+  "cache_misses": 5,
+  "tempo_medio_consulta": 0,
+  "taxa_acerto_cache": 0.0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 38,
+  "teclas_validas": 38,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 0.0,
+  "timestamp_geracao": "2025-11-16T12:01:06.607987",
+  "timestamp_lega": "2025-11-16 12:01:06",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 12:01:06 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATÓRIO_CONSOLE - Relatório exibido no console
+2025-11-16 12:03:06 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUS",
+  "tempo_sessao_segundos": 610.7010352611542,
+  "consultas_total": 0,
+  "consultas_cache": 0,
+  "consultas_banco": 5,
+  "cache_hits": 0,
+  "cache_misses": 5,
+  "tempo_medio_consulta": 0,
+  "taxa_acerto_cache": 0.0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 38,
+  "teclas_validas": 38,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 0.0,
+  "timestamp_geracao": "2025-11-16T12:03:06.622353",
+  "timestamp_lega": "2025-11-16 12:03:06",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 12:03:06 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATÓRIO_CONSOLE - Relatório exibido no console
+2025-11-16 12:05:06 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUS",
+  "tempo_sessao_segundos": 730.7253792285919,
+  "consultas_total": 0,
+  "consultas_cache": 0,
+  "consultas_banco": 5,
+  "cache_hits": 0,
+  "cache_misses": 5,
+  "tempo_medio_consulta": 0,
+  "taxa_acerto_cache": 0.0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 38,
+  "teclas_validas": 38,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 0.0,
+  "timestamp_geracao": "2025-11-16T12:05:06.646696",
+  "timestamp_lega": "2025-11-16 12:05:06",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 12:05:06 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATÓRIO_CONSOLE - Relatório exibido no console
+2025-11-16 12:07:06 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUS",
+  "tempo_sessao_segundos": 850.7442519664764,
+  "consultas_total": 0,
+  "consultas_cache": 0,
+  "consultas_banco": 5,
+  "cache_hits": 0,
+  "cache_misses": 5,
+  "tempo_medio_consulta": 0,
+  "taxa_acerto_cache": 0.0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 38,
+  "teclas_validas": 38,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 0.0,
+  "timestamp_geracao": "2025-11-16T12:07:06.665571",
+  "timestamp_lega": "2025-11-16 12:07:06",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 12:07:06 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATÓRIO_CONSOLE - Relatório exibido no console
+2025-11-16 12:09:06 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUS",
+  "tempo_sessao_segundos": 970.7619023323059,
+  "consultas_total": 0,
+  "consultas_cache": 0,
+  "consultas_banco": 5,
+  "cache_hits": 0,
+  "cache_misses": 5,
+  "tempo_medio_consulta": 0,
+  "taxa_acerto_cache": 0.0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 38,
+  "teclas_validas": 38,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 0.0,
+  "timestamp_geracao": "2025-11-16T12:09:06.683221",
+  "timestamp_lega": "2025-11-16 12:09:06",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 12:09:06 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATÓRIO_CONSOLE - Relatório exibido no console
+2025-11-16 12:11:29 - POS_Performance_POS_PLUSv2_Otimizado - INFO - [MainThread] - ✅ Consulta normal - 0.585s - SELECT produto 1...
+2025-11-16 12:11:29 - POS_Performance_POS_PLUSv2_Otimizado - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Otimizado",
+  "tempo_sessao_segundos": 0.5857722759246826,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "cache_hits": 0,
+  "cache_misses": 0,
+  "tempo_medio_consulta": 0.5846540927886963,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "teclas_validas": 0,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 1.7071480524089842,
+  "timestamp_geracao": "2025-11-16T12:11:29.920131",
+  "timestamp_lega": "2025-11-16 12:11:29",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 12:11:29 - POS_Performance_POS_PLUSv2_Otimizado - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Otimizado",
+  "tempo_sessao_segundos": 0.5875189304351807,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 0,
+  "cache_hits": 0,
+  "cache_misses": 0,
+  "tempo_medio_consulta": 0.5846540927886963,
+  "taxa_acerto_cache": 0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "teclas_validas": 0,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 1.7020728153547169,
+  "timestamp_geracao": "2025-11-16T12:11:29.921877",
+  "timestamp_lega": "2025-11-16 12:11:29",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 12:11:29 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - Cache persistente estado inicializado
+2025-11-16 12:11:29 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - CACHE_ESTADO_MISS - estado_global
+2025-11-16 12:11:29 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - CACHE_MEMORIA_MISS - produto_1
+2025-11-16 12:11:29 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - CACHE_MEMORIA_STORE - produto_1
+2025-11-16 12:11:29 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - CACHE_BANCO_LOAD - produto_1
+2025-11-16 12:11:29 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - TIMING - obter_produto_1 - 0.002s
+2025-11-16 12:11:29 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUSv2_Corrigido",
+  "tempo_sessao_segundos": 0.005112171173095703,
+  "consultas_total": 1,
+  "consultas_cache": 0,
+  "consultas_banco": 2,
+  "cache_hits": 0,
+  "cache_misses": 2,
+  "tempo_medio_consulta": 0.0021011829376220703,
+  "taxa_acerto_cache": 0.0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 0,
+  "teclas_validas": 0,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 195.61160339520566,
+  "timestamp_geracao": "2025-11-16T12:11:29.930489",
+  "timestamp_lega": "2025-11-16 12:11:29",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 12:11:29 - POS_Performance_POS_PLUSv2_Corrigido - INFO - [MainThread] - Cache completo limpo
+2025-11-16 12:11:29 - POS_Performance_POS_PLUSv2_Corrigido - ERROR - [MainThread] - ERRO - limpar_recursos_completo: 'POSSystemCompleto' object has no attribute 'cache_produtos'
+2025-11-16 12:11:31 - POS_Performance_POS_PLUS - INFO - [MainThread] - Analisador de performance configurado: AnalisadorPerformance
+2025-11-16 12:11:33 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 12:11:33 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 12:11:33 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 12:11:34 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 12:11:34 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 12:11:34 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 12:11:35 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.838s
+2025-11-16 12:11:35 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 12:11:36 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 12:11:36 - POS_Performance_POS_PLUS - INFO - [MainThread] - TIMING - processar_tecla - 0.000s
+2025-11-16 12:11:41 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATORIO_PERFORMANCE - {
+  "aplicacao": "POS_PLUS",
+  "tempo_sessao_segundos": 10.58915400505066,
+  "consultas_total": 0,
+  "consultas_cache": 0,
+  "consultas_banco": 2,
+  "cache_hits": 0,
+  "cache_misses": 2,
+  "tempo_medio_consulta": 0,
+  "taxa_acerto_cache": 0.0,
+  "erros_total": 0,
+  "mudancas_estado": 0,
+  "teclas_processadas": 10,
+  "teclas_validas": 10,
+  "teclas_invalidas": 0,
+  "consultas_por_segundo": 0.0,
+  "timestamp_geracao": "2025-11-16T12:11:41.176717",
+  "timestamp_lega": "2025-11-16 12:11:41",
+  "performance_status": "PRECISA_DE_OTIMIZACAO"
+}
+2025-11-16 12:11:41 - POS_Performance_POS_PLUS - INFO - [MainThread] - RELATÓRIO_CONSOLE - Relatório exibido no console
